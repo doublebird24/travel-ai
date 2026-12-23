@@ -23,6 +23,6 @@ echo 📍 请访问: http://localhost:5173
 echo.
 echo ⚠️  请确保已在以下文件中配置API密钥：
 echo    - server/.env
-echo    - client/src/config.js
+echo    - client/.env.local (optional map configuration)
 echo.
 pause
