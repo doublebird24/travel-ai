@@ -4,11 +4,11 @@
 
 // 高德地图JS API Key（国内）
 // 获取地址: https://console.amap.com/
-export const AMAP_JS_KEY = '3e4d409e4c447c218388bbf70ee68584';
+export const AMAP_JS_KEY = import.meta.env.VITE_AMAP_JS_KEY || '';
 
 // 谷歌地图JS API Key（国外）
 // 获取地址: https://console.cloud.google.com/google/maps-apis
-export const GOOGLE_MAPS_KEY = 'AIzaSyDnvzIn_FL0c5Wl7nJNIZrQGPSu979EiJA'; // 填入你的谷歌地图API Key
+export const GOOGLE_MAPS_KEY = import.meta.env.VITE_GOOGLE_MAPS_KEY || '';
 
 // 高德地图配置
 export const AMAP_CONFIG = {
