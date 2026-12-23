@@ -51,7 +51,7 @@ npm install
 
 ### 2. 配置API
 
-编辑 `server/.env` 文件，填入你的API密钥：
+复制 `server/.env.example` 为 `server/.env`，仅在本地填入 API 密钥（不要提交）：
 
 ```env
 # 千问API配置 (阿里云DashScope)
@@ -60,11 +60,9 @@ DASHSCOPE_API_KEY=你的千问API密钥
 # 高德地图API Key (Web服务key)
 AMAP_KEY=你的高德Web服务API密钥
 
-# 高德地图JS API Key (前端使用)
-AMAP_JS_KEY=你的高德JS API密钥
 
 # 服务器端口
-PORT=3001
+PORT=3005
 ```
 
 ### 3. 启动服务
@@ -108,11 +106,13 @@ DASHSCOPE_API_KEY=这里填千问API Key
 AMAP_KEY=这里填高德Web服务Key
 ```
 
-### 前端 (client/src/config.js)
-```javascript
-// 高德地图JS API Key
-export const AMAP_JS_KEY = '这里填高德JS API Key';
+### 前端（可选地图配置）
+复制 `client/.env.example` 为 `client/.env.local`，仅填写受域名限制、可公开给浏览器的地图 Key：
+```env
+VITE_AMAP_JS_KEY=
+VITE_GOOGLE_MAPS_KEY=
 ```
+不要将实际密钥写入源码或提交本地环境文件。
 
 ---
 
